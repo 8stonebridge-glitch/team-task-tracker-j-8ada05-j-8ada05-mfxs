@@ -50,7 +50,7 @@ export default function ManageOwnTasksPage() {
             </tr>
           </thead>
           <tbody>
-            {members.map((m) => (
+            {members.map((m: { _id: string; email: string; role: string; joinedAt: string }) => (
               <tr key={m._id} className="border-t hover:bg-muted/50">
                 <td className="px-4 py-3">{m.email}</td>
                 <td className="px-4 py-3">

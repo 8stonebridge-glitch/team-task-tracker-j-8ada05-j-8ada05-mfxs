@@ -10,7 +10,7 @@ import { useRouter } from "next/navigation";
 export default function InviteMemberPage() {
   const { orgId, userId } = useAuth();
   const router = useRouter();
-  const addMember = useMutation(api.manage-own-tasks.mutations.addMember);
+  const addMember = useMutation(api.manageOwnTasks.mutations.addMember);
 
   const [email, setEmail] = useState("");
   const [role, setRole] = useState("member");
