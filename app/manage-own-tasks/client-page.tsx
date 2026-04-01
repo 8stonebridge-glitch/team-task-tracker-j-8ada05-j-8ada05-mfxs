@@ -6,14 +6,14 @@ import { api } from "@/convex/_generated/api";
 import { useAuth } from "@clerk/nextjs";
 import { useState } from "react";
 
-export default function Manage Own TasksPage() {
+export default function ManageOwnTasksPage() {
   const { orgId, userId } = useAuth();
   const members = useQuery(
-    api.manage-own-tasks.queries.list,
+    api.manageOwnTasks.queries.list,
     orgId ? { orgId } : "skip"
   );
-  const updateRole = useMutation(api.manage-own-tasks.mutations.updateRole);
-  const removeMember = useMutation(api.manage-own-tasks.mutations.removeMember);
+  const updateRole = useMutation(api.manageOwnTasks.mutations.updateRole);
+  const removeMember = useMutation(api.manageOwnTasks.mutations.removeMember);
 
   const [removing, setRemoving] = useState<string | null>(null);
 
