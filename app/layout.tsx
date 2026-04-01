@@ -1,7 +1,7 @@
 import { ClerkProvider } from "@clerk/nextjs";
 import { ConvexClientProvider } from "./convex-provider";
 import { Sidebar } from "@/components/sidebar";
-import "../globals.css";
+import "./globals.css";
 
 export const metadata = {
   title: "Team Task Tracker",
